@@ -1,0 +1,142 @@
+// 全局样式变量和覆盖
+$primary-color: #2B6CB0;
+$primary-light: #3182CE;
+$primary-dark: #1A4F8B;
+$sidebar-bg: #1A365D;
+$sidebar-active: #2B6CB0;
+$text-primary: #2D3748;
+$text-secondary: #718096;
+$bg-color: #F0F2F5;
+$border-color: #E2E8F0;
+$success-color: #38A169;
+$danger-color: #E53E3E;
+$warning-color: #D69E2E;
+
+// Element Plus 主题覆盖
+:root {
+  --el-color-primary: #{$primary-color};
+  --el-color-primary-light-3: #4A90D9;
+  --el-color-primary-light-5: #6BA3E0;
+  --el-color-primary-light-7: #A3C4EA;
+  --el-color-primary-light-9: #D6E4F0;
+  --el-color-primary-dark-2: #{$primary-dark};
+  --el-color-success: #{$success-color};
+  --el-color-danger: #{$danger-color};
+  --el-color-warning: #{$warning-color};
+  --el-menu-bg-color: #{$sidebar-bg};
+  --el-menu-text-color: #CBD5E0;
+  --el-menu-active-color: #FFFFFF;
+  --el-menu-hover-bg-color: #{$sidebar-active};
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: $bg-color;
+  color: $text-primary;
+}
+
+// 表格样式统一
+.el-table {
+  th.el-table__cell {
+    background-color: #F7FAFC !important;
+    color: $text-primary;
+    font-weight: 600;
+  }
+}
+
+// 分页居中
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 10px 0;
+}
+
+// 搜索栏统一样式
+.search-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 16px 20px;
+  background: #fff;
+  border-radius: 6px;
+
+  .el-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .el-form-item {
+    margin-bottom: 0;
+  }
+
+  .el-input, .el-select {
+    width: 200px;
+  }
+
+  > .el-button {
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+}
+
+// 页面容器
+.page-container {
+  padding: 20px;
+
+  .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      color: $text-primary;
+    }
+  }
+
+  .table-card {
+    background: #fff;
+    border-radius: 6px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  }
+}
+
+// 对话框样式优化
+.el-dialog__header {
+  border-bottom: 1px solid $border-color;
+  padding-bottom: 15px;
+}
+
+.el-dialog__footer {
+  border-top: 1px solid $border-color;
+  padding-top: 15px;
+}
+
+// 链接按钮样式
+.el-button--text {
+  color: $primary-color;
+}
+
+// 状态标签
+.status-tag {
+  &.active {
+    color: $success-color;
+  }
+  &.inactive {
+    color: $danger-color;
+  }
+}
